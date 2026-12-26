@@ -201,19 +201,7 @@ To uphold scientific honesty in academic presentations:
 
 ---
 
-## 📸 Screenshots Section
 
-*(You can capture screenshots of your running application and place them in an `assets/` or `screenshots/` folder to display here)*
-
-| Home Page | Word Practice |
-| :---: | :---: |
-| *(Screenshot placeholder: Home Page)* | *(Screenshot placeholder: Word Practice)* |
-
-| Sentence Practice | Practice History |
-| :---: | :---: |
-| *(Screenshot placeholder: Sentence Practice)* | *(Screenshot placeholder: Practice History)* |
-
----
 
 ## 🚀 Future Enhancements
 
